@@ -1,0 +1,218 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* BODY */
+body {
+    background: linear-gradient(135deg, #eef2ff, #fdf2f8);
+    color: #1e293b;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(135deg, #6366f1, #ec4899);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo h1 {
+    font-size: 1.7rem;
+    font-weight: bold;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    margin: 0 12px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #fde68a;
+}
+
+/* HERO (IMAGEN QUE SÍ CARGA) */
+.hero {
+    height: 260px;
+    background: url("https://images.pexels.com/photos/264636/pexels-photo-264636.jpeg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+/* capa oscura */
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+/* TEXTO HERO */
+.hero-texto {
+    position: relative;
+    color: white;
+    text-align: center;
+    animation: fadeIn 1s ease;
+}
+
+.hero-texto h2 {
+    font-size: 2.2rem;
+}
+
+.hero-texto p {
+    margin-top: 10px;
+}
+
+/* BUSCADOR */
+.buscador {
+    text-align: center;
+    margin: 25px;
+}
+
+#searchInput {
+    width: 90%;
+    max-width: 420px;
+    padding: 14px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+#searchInput:focus {
+    transform: scale(1.05);
+}
+
+/* SUGERENCIAS */
+#sugerencias {
+    list-style: none;
+    max-width: 420px;
+    margin: 10px auto;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+#sugerencias li {
+    padding: 10px;
+    cursor: pointer;
+}
+
+#sugerencias li:hover {
+    background: #6366f1;
+    color: white;
+}
+
+/* FILTROS */
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px;
+}
+
+/* BOTONES */
+button {
+    background: linear-gradient(135deg, #c522c0, #06b6d4);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, #de4ad2, #67e8f9);
+}
+
+/* FORMULARIO */
+.agregar {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 20px;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.agregar input, .agregar select {
+    width: 90%;
+    padding: 10px;
+    margin: 6px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+/* PRODUCTOS */
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* TARJETAS */
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 15px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* TEXTO */
+.card h3 {
+    margin-bottom: 8px;
+}
+
+.precio {
+    color: #16a34a;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.categoria {
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: #111827;
+    color: white;
+    margin-top: 20px;
+}
+
+/* ANIMACIÓN */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}

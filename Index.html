@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Hermanitos Pereira</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER TIPO MENÚ -->
+<header class="header">
+    <div class="logo">
+        <h1>Hermanitos Pereira</h1>
+    </div>
+
+    <nav class="menu">
+        <a href="#">Inicio</a>
+        <a href="#">Productos</a>
+        <a href="#">Categorías</a>
+    </nav>
+</header>
+
+<!-- HERO (IMAGEN GRANDE) -->
+<section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-texto">
+        <h2>Tu tienda de confianza</h2>
+        <p>Encuentra productos rápido y sin complicaciones</p>
+    </div>
+</section>
+
+<!-- BUSCADOR -->
+<section class="buscador">
+    <input type="text" id="searchInput" placeholder="🔍 Buscar producto...">
+    <ul id="sugerencias"></ul>
+</section>
+
+<!-- FILTROS -->
+<section class="filtros">
+    <button onclick="mostrarTodos()">Todos</button>
+    <button onclick="filtrarCategoria('Alimentos')">Alimentos</button>
+    <button onclick="filtrarCategoria('Bebidas')">Bebidas</button>
+    <button onclick="filtrarCategoria('Higiene')">Higiene</button>
+    <button onclick="filtrarCategoria('Limpieza')">Limpieza</button>
+    <button onclick="filtrarCategoria('Otros')">Otros</button>
+</section>
+
+<!-- ORDEN -->
+<section class="orden">
+    <button onclick="ordenarPrecio('asc')">Precio ↑</button>
+    <button onclick="ordenarPrecio('desc')">Precio ↓</button>
+</section>
+
+<!-- FORMULARIO -->
+<section class="agregar">
+    <h2>Agregar producto</h2>
+    <input type="text" id="nombre" placeholder="Nombre del producto">
+    <input type="number" id="precio" placeholder="Precio">
+
+    <select id="categoria">
+        <option value="Alimentos">Alimentos</option>
+        <option value="Bebidas">Bebidas</option>
+        <option value="Higiene">Higiene</option>
+        <option value="Limpieza">Limpieza</option>
+        <option value="Otros">Otros</option>
+    </select>
+
+    <button onclick="agregarProducto()">Agregar</button>
+</section>
+
+<!-- MENSAJES -->
+<p id="noResultados" style="display:none;">No se encontraron productos</p>
+<p id="contador"></p>
+
+<!-- PRODUCTOS -->
+<section id="productos" class="productos"></section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2026 Hermanitos Pereira - Todos los derechos reservados</p>
+</footer>
+
+<!-- SCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
